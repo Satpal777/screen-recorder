@@ -1,24 +1,18 @@
-# Vanilla JavaScript Screen Recorder ⏺️
- 👉 Created by using the **MediaDevices.getDisplayMedia()** Web API.
+# Screen Recorder
 
- 👉 It is a web API method that allows a web page or application to capture and stream the content of a user's screen or a specific application window. This API is part of the WebRTC (Web Real-Time Communications) technology and provides a way for developers to create screen sharing and recording applications directly within the browser, without the need for browser plugins or additional software.
+A browser-based screen recorder built with HTML, Tailwind CSS, and the MediaRecorder API.
 
-## Features
-- Capture and record the entire screen or a specific application window
-- Preview the recorded video in real-time
-- Download the recorded video
-- Simple and easy-to-use user interface
-- Built with vanilla JavaScript and WebRTC technology
+## Preview
 
-## Getting Started
-To get started with the screen recorder app, follow these steps:
+[![Screen recorder with a preview player and recording controls](screenshots/preview.jpg)](screenshots/preview.jpg)
 
-1. Clone the repository to your local machine:
-```
-git clone ...
-```
-2. Open the index.html file in your web browser
-3. Grant permission to capture your screen or application window when prompted
-4. Click the "Start Recording" button to begin recording your screen
-5. Click the "Stop Recording" button to stop the recording and preview the video
-6. Click the "Download" button to save the recorded video
+The screenshot shows the idle controls. No screen or audio was captured.
+
+## Run locally
+
+1. Run `python -m http.server 8000 --bind 127.0.0.1` in the repository root.
+2. Open [the recorder](http://127.0.0.1:8000/) in a browser that supports screen capture.
+3. Choose **Start Recording** and select a tab, window, or screen you are comfortable sharing.
+4. Choose **Stop Recording**, then **Play** to review the recording or **Download** to save it.
+
+The initial player references a placeholder video. The recorded clip replaces it after recording stops. The **New** button has no handler in the current version.
